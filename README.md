@@ -37,7 +37,7 @@ Hi, I'm **Diana** 🎀 I build websites and apps, with a soft spot for thoughtfu
 | | |
 | :--- | :--- |
 | **🎀 frontend** | <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,js,react&theme=dark" alt="frontend" /> |
-| **⚙️ backend** | <img src="https://skillicons.dev/icons?i=nodejs,java&theme=dark" alt="backend" /> |
+| **⚙️ backend** | <img src="https://skillicons.dev/icons?i=nodejs,java,php,python&theme=dark" alt="backend" /> |
 | **🗄️ databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase&theme=dark" alt="databases" /> <img src="https://www.clever-cloud.com/favicon.ico" width="48" alt="Clever Cloud" /> |
 | **🧰 tools & design** | <img src="https://skillicons.dev/icons?i=figma,git,github,vscode&theme=dark" alt="tools" /> |
 
